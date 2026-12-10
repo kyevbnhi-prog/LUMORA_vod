@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>LUMORA – Your Entertainment. Your Universe.</title>
+<meta name="claude:search" content="Marketing website for LUMORA, a fictional premium OTT streaming app for Android. Visitors browse the app's features, supported devices and download the APK. Dark aurora glassmorphism look in purple, blue and cyan, available in English, French and Arabic. Similar to a streaming-service landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#05040d">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b3dff'/%3E%3Cstop offset='.55' stop-color='%233b6bff'/%3E%3Cstop offset='1' stop-color='%2327e3ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='2' y='2' width='36' height='36' rx='11' fill='url(%23g)'/%3E%3Cpath d='M14 9v20h13' fill='none' stroke='white' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M22 14l6 4.5-6 4.5z' fill='white'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#05040d;--navy:#0b1026;--purple:#8b3dff;--blue:#3b6bff;--cyan:#27e3ff;--violet:#b07cff;--text:#eceaf8;--mut:#a29fc0;--glass:rgba(255,255,255,.055);--line:rgba(176,124,255,.22);--grad:linear-gradient(120deg,var(--purple),var(--blue) 55%,var(--cyan));color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(78px + env(safe-area-inset-top,0px));background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI","Noto Sans Arabic","Helvetica Neue",Tahoma,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(120% 80% at 50% 0,var(--navy),var(--bg) 70%)}
+.aurora i{position:absolute;width:60vmax;height:40vmax;border-radius:50%;filter:blur(90px);opacity:.38;animation:drift 22s ease-in-out infinite alternate}
+.aurora i:nth-child(1){background:var(--purple);top:-18vmax;left:-12vmax}
+.aurora i:nth-child(2){background:var(--blue);top:10vmax;right:-20vmax;animation-delay:-7s}
+.aurora i:nth-child(3){background:var(--cyan);bottom:-24vmax;left:15vmax;opacity:.22;animation-delay:-12s}
+@keyframes drift{to{transform:translate(8vmax,5vmax) rotate(18deg) scale(1.15)}}
+.dots{position:absolute;inset:0}.dots b{position:absolute;width:3px;height:3px;border-radius:50%;background:#cfe;opacity:.5;animation:tw 5s ease-in-out infinite}
+@keyframes tw{50%{opacity:.05;transform:translateY(-14px)}}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+section{padding:96px 0}
+h1,h2,h3{line-height:1.12;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(2.5rem,6.4vw,4.9rem);font-weight:800}
+h2{font-size:clamp(1.9rem,4vw,3rem);font-weight:750}
+h3{font-size:1.15rem}
+p{margin:0}
+.mut{color:var(--mut)}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.head{text-align:center;max-width:720px;margin:0 auto 52px}.head p{margin-top:14px;color:var(--mut)}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:22px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 20px 50px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:var(--text);font:inherit;font-weight:650;text-decoration:none;cursor:pointer;transition:transform .25s,box-shadow .25s,border-color .25s}
+.btn:hover{transform:translateY(-2px);border-color:var(--cyan)}
+.btn.pri{background:var(--grad);border:0;color:#fff;box-shadow:0 8px 30px rgba(91,80,255,.45)}
+.btn.pri:hover{box-shadow:0 12px 40px rgba(39,227,255,.4)}
+.btn[aria-disabled=true]{opacity:.75;cursor:not-allowed;background:var(--glass);border:1px dashed var(--violet);box-shadow:none}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+/* nav */
+nav{position:fixed;top:env(safe-area-inset-top,0px);inset-inline:0;z-index:50;background:rgba(5,4,13,.55);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.14em;color:var(--text);text-decoration:none;font-size:1.15rem}
+.logo svg{width:34px;height:34px}
+.links{display:flex;gap:4px;margin-inline:auto;list-style:none;padding:0;margin-block:0}
+.links a{position:relative;display:block;padding:8px 14px;color:var(--mut);text-decoration:none;font-weight:600;border-radius:999px;transition:color .25s}
+.links a::after{content:"";position:absolute;inset-inline:16px;bottom:2px;height:2px;border-radius:2px;background:var(--grad);transform:scaleX(0);transition:transform .3s}
+.links a:hover,.links a.on{color:#fff}.links a:hover::after,.links a.on::after{transform:scaleX(1)}
+select{background:var(--glass);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:9px 12px;font:inherit;font-size:.9rem;min-height:40px;cursor:pointer}
+select option{background:#0b1026;color:#fff}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--glass);cursor:pointer;padding:0;position:relative}
+.burger span,.burger span::before,.burger span::after{position:absolute;inset-inline:12px;height:2px;background:#fff;border-radius:2px;content:"";transition:.3s}
+.burger span{top:21px}.burger span::before{top:-7px;inset-inline:0}.burger span::after{top:7px;inset-inline:0}
+.burger[aria-expanded=true] span{background:transparent}.burger[aria-expanded=true] span::before{top:0;transform:rotate(45deg)}.burger[aria-expanded=true] span::after{top:0;transform:rotate(-45deg)}
+/* hero */
+#home{padding-top:150px;min-height:100svh;display:flex;align-items:center}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero .sub{margin:22px 0 32px;max-width:540px;color:var(--mut);font-size:1.1rem}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.promo{margin-top:34px;display:inline-block;padding:10px 20px;border-radius:999px;font-weight:650;font-size:.95rem}
+.stage{position:relative;height:540px;display:grid;place-items:center}
+.stage::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:conic-gradient(from 90deg,var(--purple),var(--blue),var(--cyan),var(--violet),var(--purple));filter:blur(70px);opacity:.45;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.phone{position:relative;width:250px;height:510px;border-radius:38px;padding:10px;background:#0a0a14;border:1px solid rgba(255,255,255,.2);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(139,61,255,.3)}
+.scr{height:100%;border-radius:29px;overflow:hidden;background:linear-gradient(180deg,#120d2c,#070612);padding:14px 12px;display:flex;flex-direction:column;gap:10px;position:relative}
+.scr .tb{display:flex;justify-content:space-between;align-items:center;font-size:.7rem;font-weight:800;letter-spacing:.14em}
+.scr .tb em{width:22px;height:22px;border-radius:50%;background:var(--grad)}
+.feat{height:150px;border-radius:16px;position:relative;overflow:hidden;background:radial-gradient(circle at 70% 25%,var(--cyan),transparent 40%),linear-gradient(135deg,var(--purple),var(--navy) 80%);flex:none}
+.feat::after{content:"";position:absolute;inset-inline-start:14px;bottom:14px;width:34px;height:34px;border-radius:50%;background:#fff;opacity:.92;clip-path:polygon(32% 22%,32% 78%,78% 50%)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chips span{font-size:.6rem;padding:3px 9px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid var(--line)}.chips span:first-child{background:var(--grad);border:0}
+.row{display:flex;gap:7px}.row u{flex:1;aspect-ratio:2/3;border-radius:9px;background:var(--g)}
+.nbar{margin-top:auto;display:flex;justify-content:space-around}.nbar i{width:18px;height:4px;border-radius:3px;background:rgba(255,255,255,.25)}.nbar i:first-child{background:var(--cyan)}
+.fl{position:absolute;padding:12px 16px;display:flex;align-items:center;gap:10px;font-size:.85rem;font-weight:650;animation:bob 6s ease-in-out infinite alternate}
+.fl svg{width:22px;height:22px;color:var(--cyan)}
+.fl.a{inset-inline-start:-4%;top:18%}.fl.b{inset-inline-end:-2%;bottom:16%;animation-delay:-3s}
+@keyframes bob{to{transform:translateY(-16px)}}
+.pos{--g:linear-gradient(160deg,#7b2cff,#1b2a6b)}.p2{--g:linear-gradient(160deg,#27e3ff,#3b3bd4)}.p3{--g:linear-gradient(160deg,#b07cff,#3a1470)}.p4{--g:linear-gradient(160deg,#3b6bff,#0b1026)}
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{padding:30px;transition:transform .3s,border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-5px);border-color:rgba(39,227,255,.5);box-shadow:0 24px 60px rgba(60,80,255,.25)}
+.card p{color:var(--mut);margin-top:10px}
+.ico{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;margin-bottom:18px;background:linear-gradient(135deg,rgba(139,61,255,.35),rgba(39,227,255,.2));border:1px solid var(--line)}
+.ico svg{width:25px;height:25px;stroke:var(--cyan);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.fgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.fgrid .card{padding:24px}.fgrid h3{font-size:1.02rem}.fgrid p{font-size:.92rem}
+/* platforms */
+.plat{display:flex;flex-direction:column}
+.dev{height:200px;display:grid;place-items:center;margin-bottom:22px;border-radius:16px;background:radial-gradient(circle at 50% 100%,rgba(139,61,255,.25),transparent 70%)}
+.d-ph{width:86px;height:170px;border-radius:16px;border:3px solid #2a2750}
+.d-tb{width:170px;height:130px;border-radius:14px;border:4px solid #2a2750}
+.d-tv{width:230px;height:130px;border-radius:8px;border:4px solid #2a2750;position:relative}
+.d-tv::after{content:"";position:absolute;left:50%;bottom:-18px;width:70px;height:10px;transform:translateX(-50%);background:#2a2750;border-radius:4px}
+.d-ph,.d-tb,.d-tv{background:radial-gradient(circle at 75% 25%,rgba(39,227,255,.8),transparent 35%),linear-gradient(135deg,var(--purple),var(--navy));box-shadow:0 0 36px rgba(59,107,255,.35);display:flex;flex-direction:column;justify-content:flex-end;padding:8px;gap:5px}
+.d-ph i,.d-tb i,.d-tv i{display:block;height:20%;border-radius:5px;background:rgba(255,255,255,.18)}
+.d-tb,.d-tv{flex-direction:row;align-items:flex-end}.d-tb i,.d-tv i{flex:1;height:38%}
+.plat ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px;color:var(--mut)}
+.plat li{display:flex;gap:10px;align-items:center}.plat li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan);flex:none}
+/* download */
+.dl{position:relative;overflow:hidden;padding:60px 48px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;background:linear-gradient(135deg,rgba(139,61,255,.25),rgba(59,107,255,.14) 50%,rgba(39,227,255,.14))}
+.dl .big{width:86px;height:86px;margin-bottom:22px}
+.dl p.d{margin:16px 0 26px;color:var(--mut)}
+.info{display:grid;gap:6px;margin-top:22px;font-size:.92rem;color:var(--mut)}.info b{color:var(--text)}
+.note{margin-top:16px;font-size:.85rem;color:var(--mut)}
+.code{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:24px;padding:16px 20px;border-radius:16px;background:rgba(5,4,13,.45);border:1px dashed var(--violet)}
+.code .num{display:block;font-size:2rem;letter-spacing:.18em;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:all}
+.cp{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:var(--text);font:inherit;font-weight:650;cursor:pointer;transition:border-color .25s}
+.cp:hover{border-color:var(--cyan)}
+@media(max-width:980px){.code{justify-content:center;text-align:center}}
+.dl .phone{margin-inline:auto;transform:rotate(5deg);width:220px;height:450px}
+[dir=rtl] .dl .phone{transform:rotate(-5deg)}
+/* footer */
+footer{border-top:1px solid var(--line);background:rgba(5,4,13,.7);padding:56px 0 30px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+.fg h4{margin:0 0 14px}.fg ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.fg a,.fg span.l{color:var(--mut);text-decoration:none}.fg a:hover{color:var(--cyan)}
+.fg span.l{cursor:default}
+.copy{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;color:var(--mut);font-size:.88rem}
+.faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
+.faq details{border-radius:18px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:border-color .3s}
+.faq details[open]{border-color:rgba(39,227,255,.5)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;font-weight:650}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--grad);font-size:1.2rem;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 24px 22px;color:var(--mut)}
+.inst{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.tight{padding-top:0}
+.devcta{max-width:960px}.devcta p{margin:14px 0 0}
+.dchips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:26px 0 30px}
+.dchip{display:flex;align-items:center;gap:10px;padding:10px 18px;border-radius:999px;background:rgba(5,4,13,.45);border:1px solid var(--line);font-weight:650}
+.dchip svg{width:20px;height:20px;stroke:var(--cyan);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.steps{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:14px;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;color:var(--mut)}
+.steps li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:#fff;font-weight:700;font-size:.9rem}
+@media(max-width:980px){.inst{grid-template-columns:1fr}}
+.faqcta{max-width:820px;margin:28px auto 0;padding:40px 28px;text-align:center;background:linear-gradient(135deg,rgba(139,61,255,.25),rgba(39,227,255,.12))}
+.faqcta h3{font-size:1.6rem}.faqcta p{margin:10px 0 24px}.faqcta .cta{justify-content:center}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(max-width:980px){.fgrid{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr;text-align:center}.hero .sub{margin-inline:auto}.cta{justify-content:center}.stage{height:500px}.dl{grid-template-columns:1fr;text-align:center;padding:44px 26px}.dl .big{margin-inline:auto}.dl .btn{width:100%}.grid3{grid-template-columns:1fr}.links{display:none;position:absolute;top:70px;inset-inline:0;flex-direction:column;padding:14px 20px 20px;background:rgba(5,4,13,.94);backdrop-filter:blur(20px);border-bottom:1px solid var(--line);margin:0}.links.open{display:flex}.links a{padding:14px}.burger{display:block}.bar .btn.pri{margin-inline-start:auto}.fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/-1}}
+@media(max-width:600px){section{padding:68px 0}.fgrid{grid-template-columns:1fr}.bar .btn.pri{display:none}.bar select{margin-inline-start:auto}.fg{grid-template-columns:1fr}.fl{display:none}.stage{height:480px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="aurora"><i></i><i></i><i></i><div class="dots" id="dots"></div></div>
+
+<nav><div class="wrap bar">
+<a class="logo" href="#home" aria-label="LUMORA"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b3dff"/><stop offset=".55" stop-color="#3b6bff"/><stop offset="1" stop-color="#27e3ff"/></linearGradient></defs><rect x="2" y="2" width="36" height="36" rx="11" fill="url(#lg)"/><path d="M14 9v20h13" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 14l6 4.5-6 4.5z" fill="#fff"/></svg>LUMORA</a>
+<ul class="links" id="links">
+<li><a href="#home" data-i="nav0"></a></li><li><a href="#about" data-i="nav1"></a></li><li><a href="#features" data-i="nav2"></a></li><li><a href="#platforms" data-i="nav3"></a></li><li><a href="#faq" data-i="nav5"></a></li>
+</ul>
+<a class="btn pri" href="#download" data-i="nav4"></a>
+<select class="langsel" id="lang" aria-label="Language"><option value="en">🇬🇧 English</option><option value="fr">🇫🇷 Français</option><option value="ar">🇸🇦 العربية</option></select>
+<button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
+</div></nav>
+
+<main>
+<section id="home"><div class="wrap hero">
+<div>
+<h1 class="grad" data-i="h1"></h1>
+<p class="sub" data-i="hsub"></p>
+<div class="cta"><a class="btn pri" href="#download" data-i="hb1"></a><a class="btn" href="#features" data-i="hb2"></a></div>
+<div class="glass promo" data-i="promo"></div>
+</div>
+<div class="stage" aria-hidden="true">
+<div class="phone"><div class="scr">
+<div class="tb"><span>LUMORA</span><em></em></div>
+<div class="chips"><span data-f="0"></span><span data-f="1"></span><span data-f="2"></span></div>
+<div class="feat"></div>
+<div class="row"><u class="pos"></u><u class="p2"></u><u class="p3"></u></div>
+<div class="row"><u class="p4"></u><u class="p3"></u><u class="pos"></u></div>
+<div class="nbar"><i></i><i></i><i></i><i></i></div>
+</div></div>
+<div class="glass fl a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg><span data-f="6"></span></div>
+<div class="glass fl b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8"/></svg><span data-f="2"></span></div>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<div class="head rv"><h2 data-i="aT"></h2><p data-i="aD"></p></div>
+<div class="grid3">
+<div class="glass card rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><h3 data-i="a1t"></h3><p data-i="a1d"></p></div>
+<div class="glass card rv"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div><h3 data-i="a2t"></h3><p data-i="a2d"></p></div>
+<div class="glass card rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6L12 16.8 6.7 19.6l1.1-6L3.4 9.4l6-.8z"/></svg></div><h3 data-i="a3t"></h3><p data-i="a3d"></p></div>
+</div></div></section>
+
+<section id="features"><div class="wrap">
+<div class="head rv"><h2 data-i="fT"></h2><p data-i="fD"></p></div>
+<div class="fgrid" id="fgrid"></div>
+</div></section>
+
+<section id="platforms"><div class="wrap">
+<div class="head rv"><h2 data-i="pT"></h2><p data-i="pD"></p></div>
+<div class="grid3">
+<div class="glass card plat rv"><div class="dev"><div class="d-ph"><i></i><i></i></div></div><h3 data-i="p1t"></h3><ul data-list="p1"></ul></div>
+<div class="glass card plat rv"><div class="dev"><div class="d-tb"><i></i><i></i><i></i></div></div><h3 data-i="p2t"></h3><ul data-list="p2"></ul></div>
+<div class="glass card plat rv"><div class="dev"><div class="d-tv"><i></i><i></i><i></i><i></i></div></div><h3 data-i="p3t"></h3><ul data-list="p3"></ul></div>
+</div></div></section>
+
+<section id="devices" class="tight"><div class="wrap">
+<div class="glass faqcta devcta rv"><h2 data-i="devT"></h2><p class="mut" style="margin-top:14px" data-i="devD"></p>
+<div class="dchips">
+<span class="dchip"><svg viewBox="0 0 24 24"><path d="M7 3h10v18H7zM11 18h2"/></svg><span data-i="p1t"></span></span>
+<span class="dchip"><svg viewBox="0 0 24 24"><path d="M3 4h18v16H3zM11 17h2"/></svg><span data-i="p2t"></span></span>
+<span class="dchip"><svg viewBox="0 0 24 24"><path d="M3 5h18v12H3zM8 21h8M12 17v4"/></svg><span data-i="p3t"></span></span>
+</div>
+<div class="cta"><span id="devbtn"></span><a class="btn" href="#install" data-i="devG"></a></div></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<div class="head rv"><h2 data-i="faqT"></h2><p data-i="faqD"></p></div>
+<div class="faq rv" id="faqlist"></div>
+<div class="glass faqcta rv"><h3 data-i="faqCT"></h3><p class="mut" data-i="faqCD"></p><div class="cta"><a class="btn pri" href="#download" data-i="hb1"></a><a class="btn" href="#features" data-i="hb2"></a></div></div>
+</div></section>
+
+<section id="download"><div class="wrap">
+<div class="glass dl rv">
+<div>
+<svg class="big" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="11" fill="url(#lg)"/><path d="M14 9v20h13" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 14l6 4.5-6 4.5z" fill="#fff"/></svg>
+<h2 class="grad" data-i="dT"></h2>
+<p class="d" data-i="dD"></p>
+<div id="dlbtn"></div>
+<div class="info"><div><b data-i="dVer"></b> <span dir="ltr">1.0.0</span></div><div><b data-i="dFile"></b> APK (LUMORA_1.0.0.apk)</div><div><b data-i="dMin"></b> <span data-i="dMinV"></span></div></div>
+<p class="note" data-i="dNote"></p>
+<div class="code"><div><div class="mut" data-i="dcT"></div><strong class="num" dir="ltr" id="dcode">7427144</strong></div><button class="cp" id="cpy" type="button" data-i="copy"></button></div>
+<p class="note" data-i="dcD"></p>
+</div>
+<div class="phone" aria-hidden="true"><div class="scr">
+<div class="tb"><span>LUMORA</span><em></em></div>
+<div class="feat"></div>
+<div class="row"><u class="p2"></u><u class="pos"></u><u class="p4"></u></div>
+<div class="row"><u class="p3"></u><u class="p4"></u><u class="p2"></u></div>
+<div class="nbar"><i></i><i></i><i></i><i></i></div>
+</div></div>
+</div></div></section>
+<section id="install"><div class="wrap">
+<div class="head rv"><h2 data-i="instT"></h2><p data-i="instD"></p></div>
+<div class="inst">
+<div class="glass card rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M7 3h10v18H7zM11 18h2"/></svg></div><h3 data-i="i1t"></h3><ul class="steps" data-list="i1"></ul></div>
+<div class="glass card rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 5h18v12H3zM8 21h8M12 17v4"/></svg></div><h3 data-i="i2t"></h3><ul class="steps" data-list="i2"></ul></div>
+</div>
+<div class="glass faqcta rv"><h3 data-i="instCT"></h3><p class="mut" data-i="instCD"></p><div class="cta"><span id="instbtn"></span><a class="btn" href="#faq" data-i="nav5"></a></div></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="fg">
+<div><a class="logo" href="#home">LUMORA</a><p class="mut" style="margin-top:14px;max-width:340px" data-i="fDesc"></p></div>
+<div><h4 data-i="fQ"></h4><ul><li><a href="#home" data-i="nav0"></a></li><li><a href="#about" data-i="nav1"></a></li><li><a href="#features" data-i="nav2"></a></li><li><a href="#platforms" data-i="nav3"></a></li><li><a href="#faq" data-i="nav5"></a></li><li><a href="#download" data-i="nav4"></a></li></ul></div>
+<div><h4 data-i="fL"></h4><ul><li><span class="l" data-i="priv"></span></li><li><span class="l" data-i="terms"></span></li><li><span class="l" data-i="contact"></span></li></ul></div>
+</div>
+<div class="copy"><span>© 2026 LUMORA. <span data-i="rights"></span></span><span data-i="fDesc"></span></div>
+</div></footer>
+
+<script>
+// Set the path to your APK file (e.g. "assets/lumora.apk"). Leave empty to show "Coming Soon".
+var APK_PATH = "https://www.mediafire.com/file/d7gd8jvvhl8epg8/LUMORA_1.0.0.apk/file";
+
+var T = {
+en:{dVer:"Version:",devT:"Is your device compatible?",devD:"LUMORA runs on Android 7.0 Nougat (API 24) or higher on these devices.",devG:"See install steps",instT:"Install LUMORA in minutes",instD:"Choose the steps that match your device.",i1t:"Android smartphone or tablet",i1:["Tap Download for Android above to get the APK file.","Open the downloaded file.","If Android asks, allow installs from this source in Settings.","Tap Install, then open LUMORA."],i2t:"Android TV",i2:["Install the Downloader app from your TV’s app store.","Open Downloader and enter the code 7427144.","Wait for the file to download, then select Install.","If asked, allow Downloader to install unknown apps, then open LUMORA."],instCT:"Ready to install?",instCD:"Get the APK now and follow the steps above.",nav0:"Home",nav1:"About",nav2:"Features",nav3:"Platforms",nav4:"Download",nav5:"FAQ",faqT:"Frequently Asked Questions",faqD:"Quick answers before you download LUMORA.",faqCT:"Ready to start watching?",faqCD:"Download LUMORA and start exploring.",faq:[["Which devices can run LUMORA?","LUMORA is made for Android smartphones, tablets, and Android TV devices running Android 7.0 Nougat (API 24) or higher."],["Do I need an account?","No. There is no login or registration."],["Which languages are available?","English, French, and Arabic, with a full right-to-left layout for Arabic."],["How do I install LUMORA on Android TV?","Open the Downloader app on your TV and enter the code 7427144, or get the APK file from the Download section."],["Is LUMORA available for iPhone or computers?","Not at the moment. This page lists supported Android devices only."]],
+h1:"Your Entertainment. Your Universe.",hsub:"Discover a new world of movies, series, and entertainment with LUMORA. Experience streaming in a beautifully designed cinematic universe.",hb1:"Download LUMORA",hb2:"Explore Features",promo:"Movies. Series. Entertainment. All in One Place.",
+aT:"About LUMORA",aD:"LUMORA is a modern entertainment platform designed to bring movies, series, and television experiences together in one elegant streaming environment.",
+a1t:"Our Vision",a1d:"Making entertainment more accessible through a beautiful and modern viewing experience.",a2t:"Our Mission",a2d:"Creating a simple, elegant, and enjoyable streaming experience across supported devices.",a3t:"Our Experience",a3d:"Discover entertainment through an intuitive interface, cinematic visuals, and modern technology.",
+fT:"Everything You Need for Entertainment",fD:"Discover the features that make LUMORA a modern entertainment experience.",
+feats:[["Movies","Discover a collection of movies through a modern cinematic interface."],["TV Series","Explore series, seasons, and episodes."],["Live TV","Access a dedicated live television interface."],["Smart Search","Find movies and series quickly."],["My Watchlist","Save your favorite entertainment and access it whenever you want."],["Watch History","Keep track of previously watched content."],["Continue Watching","Resume your entertainment from where you stopped."],["Multi-Device Support","Enjoy a responsive experience across compatible devices."],["Multi-Language Support","Use LUMORA in English, French, or Arabic."],["Dark Mode","Enjoy a comfortable, elegant, dark-only interface."],["Modern Video Player","Experience a clean and intuitive video playback interface."],["User-Friendly Interface","Enjoy simple navigation and beautiful layouts."]],
+pT:"Entertainment Across Your Devices",pD:"Enjoy the LUMORA experience on supported Android devices.",
+p1t:"Android Smartphones",p1:["Optimized mobile experience.","Responsive interface.","Easy navigation."],p2t:"Android Tablets",p2:["Adaptive layouts.","Larger viewing interface.","Comfortable navigation."],p3t:"Android TV",p3:["TV-friendly interface.","Remote-control navigation.","Large-screen experience."],
+dT:"Your Next Entertainment Experience Starts Here.",dD:"Download LUMORA and discover a modern world of movies, series, and entertainment.",dBtn:"Download for Android",dSoon:"Coming Soon",dFile:"File format:",dMin:"Minimum Android version:",dMinV:"Android 7.0 Nougat (API 24)",dNote:"Compatible with supported Android smartphones, tablets, and Android TV devices.",dcT:"Downloader code",dcD:"On Android TV, open the Downloader app and enter this code to get LUMORA.",copy:"Copy code",copied:"Copied",
+fDesc:"LUMORA – Your Entertainment. Your Universe.",fQ:"Quick links",fL:"Information",priv:"Privacy Policy",terms:"Terms and Conditions",contact:"Contact: to be added",rights:"All rights reserved."},
+fr:{dVer:"Version :",devT:"Votre appareil est-il compatible ?",devD:"LUMORA fonctionne sous Android 7.0 Nougat (API 24) ou version ultérieure sur ces appareils.",devG:"Voir les étapes d’installation",instT:"Installez LUMORA en quelques minutes",instD:"Choisissez les étapes adaptées à votre appareil.",i1t:"Smartphone ou tablette Android",i1:["Touchez Télécharger pour Android ci-dessus pour obtenir le fichier APK.","Ouvrez le fichier téléchargé.","Si Android le demande, autorisez les installations depuis cette source dans les Paramètres.","Touchez Installer, puis ouvrez LUMORA."],i2t:"Android TV",i2:["Installez l’application Downloader depuis la boutique d’applications de votre téléviseur.","Ouvrez Downloader et saisissez le code 7427144.","Attendez la fin du téléchargement, puis sélectionnez Installer.","Si nécessaire, autorisez Downloader à installer des applications inconnues, puis ouvrez LUMORA."],instCT:"Prêt à installer ?",instCD:"Obtenez l’APK maintenant et suivez les étapes ci-dessus.",nav0:"Accueil",nav1:"À propos",nav2:"Fonctionnalités",nav3:"Plateformes",nav4:"Télécharger",nav5:"FAQ",faqT:"Questions fréquentes",faqD:"Des réponses rapides avant de télécharger LUMORA.",faqCT:"Prêt à commencer ?",faqCD:"Téléchargez LUMORA et commencez à explorer.",faq:[["Quels appareils prennent en charge LUMORA ?","LUMORA est conçu pour les smartphones, tablettes et appareils Android TV sous Android 7.0 Nougat (API 24) ou version ultérieure."],["Ai-je besoin d’un compte ?","Non. Il n’y a ni connexion ni inscription."],["Quelles langues sont disponibles ?","Anglais, français et arabe, avec une mise en page de droite à gauche complète pour l’arabe."],["Comment installer LUMORA sur Android TV ?","Ouvrez l’application Downloader sur votre téléviseur et saisissez le code 7427144, ou récupérez le fichier APK dans la section Télécharger."],["LUMORA est-il disponible sur iPhone ou ordinateur ?","Pas pour le moment. Cette page ne présente que les appareils Android pris en charge."]],
+h1:"Votre divertissement. Votre univers.",hsub:"Découvrez un nouveau monde de films, de séries et de divertissement avec LUMORA. Vivez le streaming dans un univers cinématographique magnifiquement conçu.",hb1:"Télécharger LUMORA",hb2:"Découvrir les fonctionnalités",promo:"Films. Séries. Divertissement. Tout au même endroit.",
+aT:"À propos de LUMORA",aD:"LUMORA est une plateforme de divertissement moderne conçue pour réunir films, séries et expériences télévisuelles dans un environnement de streaming élégant.",
+a1t:"Notre vision",a1d:"Rendre le divertissement plus accessible grâce à une expérience de visionnage moderne et soignée.",a2t:"Notre mission",a2d:"Créer une expérience de streaming simple, élégante et agréable sur les appareils compatibles.",a3t:"Notre expérience",a3d:"Découvrez le divertissement grâce à une interface intuitive, des visuels cinématographiques et une technologie moderne.",
+fT:"Tout ce qu’il faut pour se divertir",fD:"Découvrez les fonctionnalités qui font de LUMORA une expérience de divertissement moderne.",
+feats:[["Films","Découvrez une collection de films dans une interface cinématographique moderne."],["Séries TV","Explorez les séries, les saisons et les épisodes."],["TV en direct","Accédez à une interface dédiée à la télévision en direct."],["Recherche intelligente","Trouvez rapidement des films et des séries."],["Ma liste","Enregistrez vos contenus préférés et retrouvez-les quand vous voulez."],["Historique","Gardez une trace des contenus déjà regardés."],["Reprendre la lecture","Reprenez votre programme là où vous l’avez arrêté."],["Multi-appareils","Profitez d’une expérience adaptative sur les appareils compatibles."],["Multilingue","Utilisez LUMORA en anglais, en français ou en arabe."],["Mode sombre","Profitez d’une interface élégante, confortable et exclusivement sombre."],["Lecteur vidéo moderne","Découvrez une interface de lecture vidéo claire et intuitive."],["Interface conviviale","Profitez d’une navigation simple et de belles mises en page."]],
+pT:"Le divertissement sur tous vos appareils",pD:"Profitez de LUMORA sur les appareils Android compatibles.",
+p1t:"Smartphones Android",p1:["Expérience mobile optimisée.","Interface adaptative.","Navigation facile."],p2t:"Tablettes Android",p2:["Mises en page adaptatives.","Interface de visionnage plus grande.","Navigation confortable."],p3t:"Android TV",p3:["Interface adaptée à la télévision.","Navigation à la télécommande.","Expérience grand écran."],
+dT:"Votre prochaine expérience de divertissement commence ici.",dD:"Téléchargez LUMORA et découvrez un monde moderne de films, de séries et de divertissement.",dBtn:"Télécharger pour Android",dSoon:"Bientôt disponible",dFile:"Format du fichier :",dMin:"Version Android minimale :",dMinV:"Android 7.0 Nougat (API 24)",dNote:"Compatible avec les smartphones, tablettes et appareils Android TV pris en charge.",dcT:"Code Downloader",dcD:"Sur Android TV, ouvrez l’application Downloader et saisissez ce code pour obtenir LUMORA.",copy:"Copier le code",copied:"Copié",
+fDesc:"LUMORA – Votre divertissement. Votre univers.",fQ:"Liens rapides",fL:"Informations",priv:"Politique de confidentialité",terms:"Conditions générales",contact:"Contact : à venir",rights:"Tous droits réservés."},
+ar:{dVer:"الإصدار:",devT:"هل جهازك متوافق؟",devD:"يعمل لومورا بإصدار أندرويد 7.0 نوغا (API 24) أو أحدث على هذه الأجهزة.",devG:"عرض خطوات التثبيت",instT:"ثبّت لومورا في دقائق",instD:"اختر الخطوات المناسبة لجهازك.",i1t:"هاتف أو جهاز لوحي يعمل بأندرويد",i1:["اضغط على تحميل لأندرويد أعلاه للحصول على ملف APK.","افتح الملف الذي تم تحميله.","إذا طلب أندرويد ذلك، اسمح بالتثبيت من هذا المصدر في الإعدادات.","اضغط على تثبيت ثم افتح لومورا."],i2t:"أندرويد تي في",i2:["ثبّت تطبيق Downloader من متجر تطبيقات التلفزيون.","افتح Downloader وأدخل الرمز 7427144.","انتظر انتهاء التحميل ثم اختر تثبيت.","إذا طُلب منك، اسمح لـ Downloader بتثبيت تطبيقات غير معروفة ثم افتح لومورا."],instCT:"جاهز للتثبيت؟",instCD:"احصل على ملف APK الآن واتبع الخطوات أعلاه.",nav0:"الرئيسية",nav1:"من نحن",nav2:"المميزات",nav3:"المنصات",nav4:"تحميل",nav5:"الأسئلة الشائعة",faqT:"الأسئلة الشائعة",faqD:"إجابات سريعة قبل تحميل لومورا.",faqCT:"جاهز لبدء المشاهدة؟",faqCD:"حمّل لومورا وابدأ الاستكشاف.",faq:[["ما الأجهزة التي تدعم لومورا؟","لومورا مخصص لهواتف أندرويد الذكية والأجهزة اللوحية وأجهزة أندرويد تي في بإصدار أندرويد 7.0 نوغا (API 24) أو أحدث."],["هل أحتاج إلى حساب؟","لا. لا يوجد تسجيل دخول ولا إنشاء حساب."],["ما اللغات المتاحة؟","الإنجليزية والفرنسية والعربية، مع دعم كامل لاتجاه الكتابة من اليمين إلى اليسار للعربية."],["كيف أثبّت لومورا على أندرويد تي في؟","افتح تطبيق Downloader على التلفزيون وأدخل الرمز 7427144، أو حمّل ملف APK من قسم التحميل."],["هل لومورا متوفر على آيفون أو الحاسوب؟","ليس حالياً. تعرض هذه الصفحة أجهزة أندرويد المدعومة فقط."]],
+h1:"ترفيهك. عالمك.",hsub:"اكتشف عالماً جديداً من الأفلام والمسلسلات والترفيه مع لومورا. عِش تجربة بث داخل عالم سينمائي مصمم بإتقان.",hb1:"حمّل لومورا",hb2:"استكشف المميزات",promo:"أفلام. مسلسلات. ترفيه. كل شيء في مكان واحد.",
+aT:"عن لومورا",aD:"لومورا منصة ترفيه عصرية صُمّمت لتجمع الأفلام والمسلسلات والتجارب التلفزيونية في بيئة بث أنيقة واحدة.",
+a1t:"رؤيتنا",a1d:"جعل الترفيه في متناول الجميع عبر تجربة مشاهدة جميلة وعصرية.",a2t:"مهمتنا",a2d:"تقديم تجربة بث بسيطة وأنيقة وممتعة على الأجهزة المدعومة.",a3t:"تجربتنا",a3d:"اكتشف الترفيه عبر واجهة سهلة الاستخدام ومرئيات سينمائية وتقنية حديثة.",
+fT:"كل ما تحتاجه للترفيه",fD:"اكتشف المميزات التي تجعل لومورا تجربة ترفيه عصرية.",
+feats:[["الأفلام","اكتشف مجموعة من الأفلام عبر واجهة سينمائية حديثة."],["المسلسلات","تصفّح المسلسلات والمواسم والحلقات."],["البث المباشر","استمتع بواجهة مخصصة للتلفزيون المباشر."],["البحث الذكي","اعثر على الأفلام والمسلسلات بسرعة."],["قائمتي","احفظ ما تفضله من محتوى وارجع إليه في أي وقت."],["سجل المشاهدة","تابع المحتوى الذي شاهدته سابقاً."],["متابعة المشاهدة","استأنف المشاهدة من حيث توقفت."],["دعم عدة أجهزة","استمتع بتجربة متجاوبة على الأجهزة المتوافقة."],["دعم عدة لغات","استخدم لومورا بالإنجليزية أو الفرنسية أو العربية."],["الوضع الداكن","استمتع بواجهة داكنة أنيقة ومريحة للعين."],["مشغّل فيديو عصري","جرّب واجهة تشغيل فيديو نظيفة وسهلة."],["واجهة سهلة الاستخدام","تنقّل ببساطة واستمتع بتصاميم جميلة."]],
+pT:"الترفيه على جميع أجهزتك",pD:"استمتع بتجربة لومورا على أجهزة أندرويد المدعومة.",
+p1t:"هواتف أندرويد الذكية",p1:["تجربة محسّنة للهواتف.","واجهة متجاوبة.","تنقّل سهل."],p2t:"أجهزة أندرويد اللوحية",p2:["تخطيطات متكيفة.","واجهة مشاهدة أكبر.","تنقّل مريح."],p3t:"أندرويد تي في",p3:["واجهة مناسبة للتلفزيون.","تنقّل بالريموت كنترول.","تجربة الشاشة الكبيرة."],
+dT:"تجربتك الترفيهية القادمة تبدأ من هنا.",dD:"حمّل لومورا واكتشف عالماً حديثاً من الأفلام والمسلسلات والترفيه.",dBtn:"تحميل لأندرويد",dSoon:"قريباً",dFile:"صيغة الملف:",dMin:"أقل إصدار أندرويد:",dMinV:"أندرويد 7.0 نوغا (API 24)",dNote:"متوافق مع هواتف أندرويد الذكية والأجهزة اللوحية وأجهزة أندرويد تي في المدعومة.",dcT:"رمز Downloader",dcD:"على أندرويد تي في، افتح تطبيق Downloader وأدخل هذا الرمز للحصول على لومورا.",copy:"نسخ الرمز",copied:"تم النسخ",
+fDesc:"لومورا – ترفيهك. عالمك.",fQ:"روابط سريعة",fL:"معلومات",priv:"سياسة الخصوصية",terms:"الشروط والأحكام",contact:"التواصل: سيُضاف لاحقاً",rights:"جميع الحقوق محفوظة."}
+};
+var ICONS=["M4 4h16v16H4zM4 9h16M9 4v16","M3 5h18v12H3zM8 21h8M12 17v4","M5 12a7 7 0 0 1 14 0M8 12a4 4 0 0 1 8 0M12 12v.01M7 19h10","M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5","M6 3h12v18l-6-4-6 4z","M12 7v5l3 2M3 12a9 9 0 1 0 3-6.7M3 4v4h4","M5 4l14 8-14 8zM21 4v16","M7 3h10v18H7zM11 18h2","M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18","M20 14A8 8 0 0 1 10 4a8 8 0 1 0 10 10z","M3 5h18v14H3zM10 9l5 3-5 3z","M12 3l2.4 5 5.6.8-4 4 1 5.6L12 15.6 7 18.4l1-5.6-4-4 5.6-.8z"];
+var lang="en", dir={en:"ltr",fr:"ltr",ar:"rtl"};
+function render(l){
+  lang=l; var t=T[l];
+  document.documentElement.lang=l; document.documentElement.dir=dir[l];
+  document.querySelectorAll("[data-i]").forEach(function(e){e.textContent=t[e.dataset.i]});
+  document.querySelectorAll("[data-f]").forEach(function(e){e.textContent=t.feats[e.dataset.f][0]});
+  document.querySelectorAll("[data-list]").forEach(function(e){e.innerHTML=t[e.dataset.list].map(function(x){return "<li>"+x+"</li>"}).join("")});
+  document.getElementById("fgrid").innerHTML=t.feats.map(function(f,i){return '<div class="glass card"><div class="ico"><svg viewBox="0 0 24 24"><path d="'+ICONS[i]+'"/></svg></div><h3>'+f[0]+'</h3><p>'+f[1]+'</p></div>'}).join("");
+  document.getElementById("faqlist").innerHTML=t.faq.map(function(q,i){return '<details'+(i===0?' open':'')+'><summary>'+q[0]+'</summary><p>'+q[1]+'</p></details>'}).join("");
+  var d=document.getElementById("dlbtn");
+  if(APK_PATH){d.innerHTML='<a class="btn pri" target="_blank" rel="noopener noreferrer" href="'+APK_PATH+'">'+t.dBtn+'</a>'}
+  else{d.innerHTML='<span class="btn" role="button" aria-disabled="true">'+t.dSoon+'</span>'}
+  document.title="LUMORA – "+t.fDesc.split("– ")[1];
+  document.getElementById("instbtn").innerHTML=document.getElementById("dlbtn").innerHTML;
+  document.getElementById("devbtn").innerHTML=document.getElementById("dlbtn").innerHTML;
+  document.getElementById("lang").value=l;
+}
+var saved="en"; try{var s=localStorage.getItem("lumora-lang"); if(s&&T[s])saved=s}catch(e){}
+render(saved);
+document.getElementById("lang").addEventListener("change",function(e){render(e.target.value);try{localStorage.setItem("lumora-lang",e.target.value)}catch(x){}});
+// mobile menu
+var bg=document.getElementById("burger"),lk=document.getElementById("links");
+function closeMenu(){lk.classList.remove("open");bg.setAttribute("aria-expanded","false")}
+bg.addEventListener("click",function(){var o=lk.classList.toggle("open");bg.setAttribute("aria-expanded",o)});
+lk.addEventListener("click",function(e){if(e.target.tagName==="A")closeMenu()});
+// active link + reveal
+var secs=["home","about","features","platforms","faq","download"].map(function(i){return document.getElementById(i)});
+var navA=lk.querySelectorAll("a");
+function spy(){var y=window.scrollY+140,cur=0;secs.forEach(function(s,i){if(s.offsetTop<=y)cur=i});
+  if(window.innerHeight+window.scrollY>=document.body.scrollHeight-4)cur=secs.length-1;
+  navA.forEach(function(a,i){a.classList.toggle("on",i===cur)})}
+window.addEventListener("scroll",spy,{passive:true});spy();
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+// copy Downloader code
+document.getElementById("cpy").addEventListener("click",function(){var b=this,c=document.getElementById("dcode").textContent;
+  function done(){b.textContent=T[lang].copied;setTimeout(function(){b.textContent=T[lang].copy},1800)}
+  try{navigator.clipboard.writeText(c).then(done,function(){var r=document.createRange();r.selectNodeContents(document.getElementById("dcode"));var s=getSelection();s.removeAllRanges();s.addRange(r)})}catch(e){}
+});
+// particles
+var dots=document.getElementById("dots");
+for(var i=0;i<26;i++){var b=document.createElement("b");b.style.left=Math.random()*100+"%";b.style.top=Math.random()*100+"%";b.style.animationDelay=(-Math.random()*5)+"s";b.style.animationDuration=(4+Math.random()*5)+"s";dots.appendChild(b)}
+</script>
+</body>
+</html>
